@@ -29,3 +29,5 @@ Si le montage ne fonctionnait pas tel que, essayer d ajouter 2 résistances "pul
 ![](https://github.com/francfly12/compas/blob/master/compas%20fritzling_sch%C3%A9ma.png)
 
 ![](https://github.com/francfly12/compas/blob/master/compas%20fritzling_bb.png)
+
+[Video You tube](https://www.youtube.com/watch?v=jAMQ-1KUYG0&feature=youtu.be)
