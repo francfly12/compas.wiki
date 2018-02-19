@@ -7,8 +7,7 @@ Un compas magnétique simple
 Ingredients : 
 - Un capteur magnétique Adafruit LSM303 ou équivalent
 - Un Arduino Nano (ou un autre, tout arduino peut faire l'affaire, celui ci est plus leger et en 5V)
-- Un afficheur OLED pur chinois (attention, le prog est prévu pour un Oled 128x64 avec une interface I2C ; broches 
-(SCL/SDA)
+- Un afficheur OLED pur chinois (attention, le programme est prévu pour un Oled 128x64 avec une interface I2C ; broches SCL/SDA
 - Une alim 5V, 500ma doit suffire. Pour les essais, pas besoin d alim, le port usb la fournira.
 
 Recette :  
