@@ -2,7 +2,7 @@ Un compas magnétique simple
 
 ![](https://github.com/francfly12/compas/blob/master/compas_mag_01.jpg)
 
-![](https://github.com/francfly12/compas/blob/master/compas%20fritzling_sch%C3%A9ma.png)
+
 
 Ingredients : 
 - Un capteur magnétique Adafruit LSM303 ou équivalent
@@ -26,5 +26,7 @@ Si vous voulez embarquer ce circuit dans un avion, mettez en plus une alim avec 
 Vous aurez en finale un compas d une cinquantaine de grammes.
 On doit pouvoir faire un circuit identique en 3,3V, le capteur admet les deux tensions, 5V et 3,3V.
 Si le montage ne fonctionnait pas tel que, essayer d ajouter 2 résistances "pull up" de 4,7 K sur SDA et SCL.
+
+![](https://github.com/francfly12/compas/blob/master/compas%20fritzling_sch%C3%A9ma.png)
 
 ![](https://github.com/francfly12/compas/blob/master/compas%20fritzling_bb.png)
