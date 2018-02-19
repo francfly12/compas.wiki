@@ -1,4 +1,5 @@
 Un compas magnétique simple
+![](https://github.com/francfly12/compas/blob/master/compas%20fritzling_bb.png)
 
 Ingredients : 
 - Un capteur magnétique Adafruit LSM303 ou équivalent
