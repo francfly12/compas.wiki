@@ -1,8 +1,8 @@
-Un compas magnetique simple
+Un compas magnétique simple
 
 Ingredients : 
-- Un capteur magnetique Adafruit LSM303 ou equivalent
-- Un Arduino Nano (ou un autre, tout arduino peut faire l'affaire)
+- Un capteur magnétique Adafruit LSM303 ou équivalent
+- Un Arduino Nano (ou un autre, tout arduino peut faire l'affaire, celui ci est plus leger et en 5V)
 - Un afficheur OLED pur chinois (attention, le prog est prévu pour un Oled 128x64 avec une interface I2C ; broches 
 (SCL/SDA)
 - Une alim 5V, 500ma doit suffire. Pour les essais, pas besoin d alim, le port usb la fournira.
@@ -12,8 +12,12 @@ Toutes les alim sur le +5V, toutes les masses (gnd) ensemble. Mettre une capa ch
 La broche A4 de l arduino sur SDA.
 La broche A5 sur SCL.
 
-Connecter l Arduino au PC, chargez le code. Ca doit fonctionner.
-Attention, le capteur est tres sensible aux courants magentiques qui passent a proximite. eloignez le au moins de 10 cm de toute perturbation electromagnetique.
+Connecter l Arduino au PC, chargez le code. Ça doit fonctionner.
+Attention, le capteur est très sensible aux courants magnétiques qui passent a proximité. éloignez le au moins de 10 cm de toute perturbation électromagnétique.
 
 Le code fonctionne. Il y a mieux, on pourrait encore optimiser l affichage pour plus de fluidite, mais c est deja ca!
 Si vous avez un afficheur different, regardez dans U8Glib comment choisir un autre driver.
+Si vous voulez embarquer ce circuit dans un avion, mettez en plus une alim avec lipo. Les circuits tout fait existent.
+Vous aurez en finale un compas d une cinquantaine de grammes.
+On doit pouvoir faire un circuit identique en 3,3V, le capteur admet les deux tensions, 5V et 3,3V.
+Si le montage ne fonctionnait pas tel que, essayer d ajouter 2 résistances "pull up" de 4,7 K sur SDA et SCL.
