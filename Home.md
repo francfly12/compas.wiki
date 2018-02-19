@@ -2,11 +2,11 @@ Un compas magnetique simple
 
 Ingredients : 
 - Un capteur magnetique Adafruit LSM303 ou equivalent
-- Un Arduino Nano (ou un autre, tout arduino peut faire l affaire)
+- Un Arduino Nano (ou un autre, tout arduino peut faire l'affaire)
 - Un afficheur OLED pur chinois (attention, le prog est prévu pour un Oled 128x64 avec une interface I2C ; broches 
 (SCL/SDA)
 - Une alim 5V, 500ma doit suffire. Pour les essais, pas besoin d alim, le port usb la fournira.
-Recette
+Recette :+1:  
 Cablez ensemble l arduino , l oled et le capteur. La meme alimentation 5V pour les 3 composants.
 Toutes les alim sur le +5V, toutes les masses (gnd) ensemble. Mettre une capa chimique (10 Uf, ou plus) en parallele sur l alim pour le filtrage.
 La broche A4 de l arduino sur SDA.
