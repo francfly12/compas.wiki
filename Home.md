@@ -6,6 +6,7 @@ Ingredients :
 - Un afficheur OLED pur chinois (attention, le prog est prévu pour un Oled 128x64 avec une interface I2C ; broches 
 (SCL/SDA)
 - Une alim 5V, 500ma doit suffire. Pour les essais, pas besoin d alim, le port usb la fournira.
+
 Recette :  
 Cablez ensemble l arduino , l oled et le capteur. La meme alimentation 5V pour les 3 composants.
 Toutes les alim sur le +5V, toutes les masses (gnd) ensemble. Mettre une capa chimique (10 Uf, ou plus) en parallele sur l alim pour le filtrage.
